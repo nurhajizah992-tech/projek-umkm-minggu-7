@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config = { darkMode: 'class' }</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edit Produk | Admin Zijah Sweet Treats</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="m-0 font-sans bg-gray-100 text-[#513b3b] dark:bg-gray-900 dark:text-gray-100 transition-colors">
+<div class="flex flex-col md:flex-row min-h-screen">
+
+  <aside class="md:w-60 shrink-0 bg-[#843f55] dark:bg-gray-800 text-white p-4 md:min-h-screen">
+    <div class="text-xl font-bold">Zijah Admin 🧁</div>
+    <p class="text-xs opacity-80 mb-4">Panel pengelola toko</p>
+    <nav class="flex flex-row md:flex-col gap-2 flex-wrap">
+      <a href="dashboard.html" class="block px-3 py-2 rounded-lg text-white no-underline transition hover:bg-white/10">📊 Dashboard</a>
+      <a href="produk.html" class="block px-3 py-2 rounded-lg text-white no-underline transition bg-white/25 font-bold">📦 Produk</a>
+      <a href="tambah-produk.html" class="block px-3 py-2 rounded-lg text-white no-underline transition hover:bg-white/10">➕ Tambah Produk</a>
+      <a href="../index.html" class="block px-3 py-2 rounded-lg text-white no-underline transition hover:bg-white/10">🌐 Lihat Website</a>
+      <a href="login.html" class="block px-3 py-2 rounded-lg text-white no-underline transition hover:bg-white/10">🚪 Keluar</a>
+      
+    </nav>
+  </aside>
+
+  <div class="flex-1 flex flex-col min-w-0">
+    <header class="bg-white dark:bg-gray-800 shadow px-6 py-4 flex justify-between items-center flex-wrap gap-2">
+      <h1 class="text-xl font-bold text-[#843f55] dark:text-pink-300">Edit Produk</h1>
+      <div class="flex items-center gap-3">
+        <span class="text-sm">Halo, Admin</span>
+        <button id="tombol-gelap" class="bg-gray-100 dark:bg-gray-700 text-[#843f55] dark:text-pink-300 font-bold px-3 py-1.5 rounded-lg shadow cursor-pointer hover:shadow-lg transition">🌙 Mode Gelap</button>
+      </div>
+    </header>
+
+    <main class="p-6 flex-1">
+      <p class="mb-4 text-sm opacity-80">ID produk: 1 (contoh tampilan edit untuk Brownies Cokelat)</p>
+      <form id="form-produk" class="bg-white dark:bg-gray-800 rounded-[14px] shadow-md p-6 max-w-2xl" novalidate>
+        <label for="nama" class="block font-bold mb-1">Nama Produk</label>
+        <input id="nama" type="text" value="Brownies Cokelat" placeholder="Contoh: Brownies Cokelat" class="w-full border border-gray-300 dark:border-gray-600 dark:bg-gray-700 rounded-lg px-3 py-2 mb-4">
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4">
+          <div>
+            <label for="harga" class="block font-bold mb-1">Harga (Rp)</label>
+            <input id="harga" type="text" inputmode="numeric" value="25000" placeholder="25000" class="w-full border border-gray-300 dark:border-gray-600 dark:bg-gray-700 rounded-lg px-3 py-2 mb-4">
+          </div>
+          <div>
+            <label for="stok" class="block font-bold mb-1">Stok</label>
+            <input id="stok" type="number" value="20" placeholder="20" class="w-full border border-gray-300 dark:border-gray-600 dark:bg-gray-700 rounded-lg px-3 py-2 mb-4">
+          </div>
+          <div>
+            <label for="kategori" class="block font-bold mb-1">Kategori</label>
+            <select id="kategori" class="w-full border border-gray-300 dark:border-gray-600 dark:bg-gray-700 rounded-lg px-3 py-2 mb-4"><option selected>Brownies</option><option>Dessert</option><option>Donat</option><option>Lainnya</option></select>
+          </div>
+          <div>
+            <label for="status" class="block font-bold mb-1">Status</label>
+            <select id="status" class="w-full border border-gray-300 dark:border-gray-600 dark:bg-gray-700 rounded-lg px-3 py-2 mb-4"><option selected>Aktif</option><option>Draft</option><option>Habis</option></select>
+          </div>
+        </div>
+
+        <label for="foto" class="block font-bold mb-1">Alamat Foto (URL)</label>
+        <input id="foto" type="text" value="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80" placeholder="https://..." class="w-full border border-gray-300 dark:border-gray-600 dark:bg-gray-700 rounded-lg px-3 py-2 mb-4">
+
+        <label for="deskripsi" class="block font-bold mb-1">Deskripsi</label>
+        <textarea id="deskripsi" rows="4" placeholder="Tulis deskripsi singkat produk" class="w-full border border-gray-300 dark:border-gray-600 dark:bg-gray-700 rounded-lg px-3 py-2 mb-4">Brownies cokelat lembut dan nikmat.</textarea>
+
+        <p id="pesan-form" class="hidden text-sm font-bold mb-4"></p>
+
+        <div class="flex gap-3 flex-wrap">
+          <button type="submit" class="bg-[#218c50] text-white px-5 py-2.5 rounded-lg font-bold cursor-pointer hover:bg-green-800 transition">Simpan Perubahan</button>
+          <a href="produk.html" class="bg-gray-200 dark:bg-gray-700 px-5 py-2.5 rounded-lg font-bold hover:bg-gray-300 dark:hover:bg-gray-600 transition">Batal</a>
+        </div>
+      </form>
+    </main>
+
+    <footer class="text-center text-sm py-4 opacity-70">© 2026 Zijah Sweet Treats - Panel Admin</footer>
+  </div>
+</div>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config = { darkMode: 'class' }</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Katalog | Zijah Sweet Treats</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="m-0 font-sans bg-[#fff8f5] text-[#513b3b] dark:bg-gray-900 dark:text-gray-100 transition-colors">
+
+<header class="bg-[#f3c6c6] dark:bg-gray-800 px-[7%] py-5 flex justify-between items-center flex-wrap gap-2.5 shadow-md">
+  <a href="index.html" class="text-[25px] font-bold text-[#843f55] dark:text-pink-300 no-underline">Zijah Sweet Treats 🧁</a>
+  <nav class="flex items-center gap-4 flex-wrap">
+    <a href="index.html" class="text-[#843f55] dark:text-pink-300 hover:underline transition">Beranda</a>
+    <a href="katalog.html" class="text-[#843f55] dark:text-pink-300 font-bold underline transition">Katalog</a>
+    <a href="tentang.html" class="text-[#843f55] dark:text-pink-300 hover:underline transition">Tentang</a>
+    <a href="kontak.html" class="text-[#843f55] dark:text-pink-300 hover:underline transition">Kontak</a>
+    <button id="tombol-gelap" class="bg-white dark:bg-gray-700 text-[#843f55] dark:text-pink-300 font-bold px-3 py-1.5 rounded-lg shadow cursor-pointer hover:shadow-lg transition">🌙 Mode Gelap</button>
+  </nav>
+</header>
+
+<main class="max-w-[1100px] mx-auto px-5 py-[35px]">
+  <h1 class="text-center text-3xl font-bold text-[#843f55] dark:text-pink-300 mb-2">Katalog Dessert</h1>
+  <p class="text-center mb-6">Pilih dessert favoritmu, lalu klik Lihat Detail.</p>
+  <div id="daftar-produk" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-[22px]"></div>
+</main>
+
+<footer class="bg-[#f3c6c6] dark:bg-gray-800 text-center p-[22px] text-[#843f55] dark:text-pink-300">
+  <strong>Zijah Sweet Treats 🧁</strong>
+  <p class="my-2 flex justify-center gap-4 flex-wrap"><a href="index.html" class="hover:underline">Beranda</a> <a href="katalog.html" class="hover:underline">Katalog</a> <a href="tentang.html" class="hover:underline">Tentang</a> <a href="kontak.html" class="hover:underline">Kontak</a> <a href="admin/login.html" class="hover:underline opacity-70">Admin</a></p>
+  <p>Dibuat dengan cinta untuk pencinta makanan manis.</p>
+  <p>© 2026 Zijah Sweet Treats</p>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/produk.js"></script>
+<script>tampilkanProduk("daftar-produk");</script>
+</body>
+</html>

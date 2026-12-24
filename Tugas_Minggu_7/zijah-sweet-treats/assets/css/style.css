@@ -1,0 +1,4 @@
+/* style.css - gaya tambahan kecil; gaya utama memakai Tailwind CSS */
+html {
+  scroll-behavior: smooth;
+}

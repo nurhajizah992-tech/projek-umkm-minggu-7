@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config = { darkMode: 'class' }</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daftar Produk | Admin Zijah Sweet Treats</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="m-0 font-sans bg-gray-100 text-[#513b3b] dark:bg-gray-900 dark:text-gray-100 transition-colors">
+<div class="flex flex-col md:flex-row min-h-screen">
+
+  <aside class="md:w-60 shrink-0 bg-[#843f55] dark:bg-gray-800 text-white p-4 md:min-h-screen">
+    <div class="text-xl font-bold">Zijah Admin 🧁</div>
+    <p class="text-xs opacity-80 mb-4">Panel pengelola toko</p>
+    <nav class="flex flex-row md:flex-col gap-2 flex-wrap">
+      <a href="dashboard.html" class="block px-3 py-2 rounded-lg text-white no-underline transition hover:bg-white/10">📊 Dashboard</a>
+      <a href="produk.html" class="block px-3 py-2 rounded-lg text-white no-underline transition bg-white/25 font-bold">📦 Produk</a>
+      <a href="tambah-produk.html" class="block px-3 py-2 rounded-lg text-white no-underline transition hover:bg-white/10">➕ Tambah Produk</a>
+      <a href="../index.html" class="block px-3 py-2 rounded-lg text-white no-underline transition hover:bg-white/10">🌐 Lihat Website</a>
+      <a href="login.html" class="block px-3 py-2 rounded-lg text-white no-underline transition hover:bg-white/10">🚪 Keluar</a>
+      
+    </nav>
+  </aside>
+
+  <div class="flex-1 flex flex-col min-w-0">
+    <header class="bg-white dark:bg-gray-800 shadow px-6 py-4 flex justify-between items-center flex-wrap gap-2">
+      <h1 class="text-xl font-bold text-[#843f55] dark:text-pink-300">Daftar Produk</h1>
+      <div class="flex items-center gap-3">
+        <span class="text-sm">Halo, Admin</span>
+        <button id="tombol-gelap" class="bg-gray-100 dark:bg-gray-700 text-[#843f55] dark:text-pink-300 font-bold px-3 py-1.5 rounded-lg shadow cursor-pointer hover:shadow-lg transition">🌙 Mode Gelap</button>
+      </div>
+    </header>
+
+    <main class="p-6 flex-1">
+      <div class="flex justify-between items-center flex-wrap gap-3 mb-5">
+        <p>Kelola semua produk Zijah Sweet Treats di sini.</p>
+        <a href="tambah-produk.html" class="bg-[#a6536a] text-white px-4 py-2 rounded-lg shadow-md hover:bg-[#843f55] hover:shadow-lg transition">+ Tambah Produk</a>
+      </div>
+
+      <div class="bg-white dark:bg-gray-800 rounded-[14px] shadow-md p-5">
+        <div class="overflow-x-auto">
+          <table class="w-full">
+            <thead><tr><th class="px-4 py-3 text-left text-sm font-bold bg-[#f3c6c6] dark:bg-gray-700 text-[#513b3b] dark:text-gray-100 whitespace-nowrap">No</th><th class="px-4 py-3 text-left text-sm font-bold bg-[#f3c6c6] dark:bg-gray-700 text-[#513b3b] dark:text-gray-100 whitespace-nowrap">Foto</th><th class="px-4 py-3 text-left text-sm font-bold bg-[#f3c6c6] dark:bg-gray-700 text-[#513b3b] dark:text-gray-100 whitespace-nowrap">Nama Produk</th><th class="px-4 py-3 text-left text-sm font-bold bg-[#f3c6c6] dark:bg-gray-700 text-[#513b3b] dark:text-gray-100 whitespace-nowrap">Harga</th><th class="px-4 py-3 text-left text-sm font-bold bg-[#f3c6c6] dark:bg-gray-700 text-[#513b3b] dark:text-gray-100 whitespace-nowrap">Stok</th><th class="px-4 py-3 text-left text-sm font-bold bg-[#f3c6c6] dark:bg-gray-700 text-[#513b3b] dark:text-gray-100 whitespace-nowrap">Status</th><th class="px-4 py-3 text-left text-sm font-bold bg-[#f3c6c6] dark:bg-gray-700 text-[#513b3b] dark:text-gray-100 whitespace-nowrap">Aksi</th></tr></thead>
+            <tbody>
+<tr><td class="px-4 py-3 border-b border-gray-200 dark:border-gray-700 text-sm kolom-no">1</td><td class="px-4 py-3 border-b border-gray-200 dark:border-gray-700 text-sm"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80" alt="Brownies Cokelat" class="w-12 h-12 object-contain rounded"></td><td class="px-4 py-3 border-b border-gray-200 dark:border-gray-700 text-sm font-bold">Brownies Cokelat</td><td class="px-4 py-3 border-b border-gray-200 dark:border-gray-700 text-sm">Rp25.000</td><td class="px-4 py-3 border-b border-gray-200 dark:border-gray-700 text-sm">20</td><td class="px-4 py-3 border-b border-gray-200 dark:border-gray-700 text-sm"><span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-bold bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-200">Aktif</span></td><td class="px-4 py-3 border-b border-gray-200 dark:border-gray-700 text-sm"><div class="flex gap-2"><a href="../detail-produk.html?id=0" class="px-3 py-1 rounded-lg bg-blue-600 text-white text-xs font-bold hover:bg-blue-700 transition">Lihat</a><a href="edit-produk.html" class="px-3 py-1 rounded-lg bg-yellow-500 text-white text-xs font-bold hover:bg-yellow-600 transition">Edit</a><button type="button" data-nama="Brownies Cokelat" class="btn-hapus px-3 py-1 rounded-lg bg-red-600 text-white text-xs font-bold cursor-pointer hover:bg-red-700 transition">Hapus</button></div></td></tr>
+<tr><td class="px-4 py-3 border-b border-gray-200 dark:border-gray-700 text-sm kolom-no">2</td><td class="px-4 py-3 border-b border-gray-200 dark:border-gray-700 text-sm"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=600&q=80" alt="Dessert Stroberi" class="w-12 h-12 object-contain rounded"></td><td class="px-4 py-3 border-b border-gray-200 dark:border-gray-700 text-sm font-bold">Dessert Stroberi</td><td class="px-4 py-3 border-b border-gray-200 dark:border-gray-700 text-sm">Rp20.000</td><td class="px-4 py-3 border-b border-gray-200 dark:border-gray-700 text-sm">15</td><td class="px-4 py-3 border-b border-gray-200 dark:border-gray-700 text-sm"><span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-bold bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-200">Aktif</span></td><td class="px-4 py-3 border-b border-gray-200 dark:border-gray-700 text-sm"><div class="flex gap-2"><a href="../detail-produk.html?id=1" class="px-3 py-1 rounded-lg bg-blue-600 text-white text-xs font-bold hover:bg-blue-700 transition">Lihat</a><a href="edit-produk.html" class="px-3 py-1 rounded-lg bg-yellow-500 text-white text-xs font-bold hover:bg-yellow-600 transition">Edit</a><button type="button" data-nama="Dessert Stroberi" class="btn-hapus px-3 py-1 rounded-lg bg-red-600 text-white text-xs font-bold cursor-pointer hover:bg-red-700 transition">Hapus</button></div></td></tr>
+<tr><td class="px-4 py-3 border-b border-gray-200 dark:border-gray-700 text-sm kolom-no">3</td><td class="px-4 py-3 border-b border-gray-200 dark:border-gray-700 text-sm"><img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=600&q=80" alt="Tiramisu Cup" class="w-12 h-12 object-contain rounded"></td><td class="px-4 py-3 border-b border-gray-200 dark:border-gray-700 text-sm font-bold">Tiramisu Cup</td><td class="px-4 py-3 border-b border-gray-200 dark:border-gray-700 text-sm">Rp18.000</td><td class="px-4 py-3 border-b border-gray-200 dark:border-gray-700 text-sm">0</td><td class="px-4 py-3 border-b border-gray-200 dark:border-gray-700 text-sm"><span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-bold bg-red-100 text-red-800 dark:bg-red-900 dark:text-red-200">Habis</span></td><td class="px-4 py-3 border-b border-gray-200 dark:border-gray-700 text-sm"><div class="flex gap-2"><a href="../detail-produk.html?id=2" class="px-3 py-1 rounded-lg bg-blue-600 text-white text-xs font-bold hover:bg-blue-700 transition">Lihat</a><a href="edit-produk.html" class="px-3 py-1 rounded-lg bg-yellow-500 text-white text-xs font-bold hover:bg-yellow-600 transition">Edit</a><button type="button" data-nama="Tiramisu Cup" class="btn-hapus px-3 py-1 rounded-lg bg-red-600 text-white text-xs font-bold cursor-pointer hover:bg-red-700 transition">Hapus</button></div></td></tr>
+<tr><td class="px-4 py-3 border-b border-gray-200 dark:border-gray-700 text-sm kolom-no">4</td><td class="px-4 py-3 border-b border-gray-200 dark:border-gray-700 text-sm"><img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=600&q=80" alt="Donat Mini" class="w-12 h-12 object-contain rounded"></td><td class="px-4 py-3 border-b border-gray-200 dark:border-gray-700 text-sm font-bold">Donat Mini</td><td class="px-4 py-3 border-b border-gray-200 dark:border-gray-700 text-sm">Rp15.000</td><td class="px-4 py-3 border-b border-gray-200 dark:border-gray-700 text-sm">30</td><td class="px-4 py-3 border-b border-gray-200 dark:border-gray-700 text-sm"><span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-bold bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-200">Aktif</span></td><td class="px-4 py-3 border-b border-gray-200 dark:border-gray-700 text-sm"><div class="flex gap-2"><a href="../detail-produk.html?id=3" class="px-3 py-1 rounded-lg bg-blue-600 text-white text-xs font-bold hover:bg-blue-700 transition">Lihat</a><a href="edit-produk.html" class="px-3 py-1 rounded-lg bg-yellow-500 text-white text-xs font-bold hover:bg-yellow-600 transition">Edit</a><button type="button" data-nama="Donat Mini" class="btn-hapus px-3 py-1 rounded-lg bg-red-600 text-white text-xs font-bold cursor-pointer hover:bg-red-700 transition">Hapus</button></div></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-sm mt-4"><b>Keterangan status:</b> <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-bold bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-200">Aktif</span> tampil di website, <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-bold bg-red-100 text-red-800 dark:bg-red-900 dark:text-red-200">Habis</span> stok kosong, <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-bold bg-yellow-100 text-yellow-800 dark:bg-yellow-900 dark:text-yellow-200">Draft</span> belum dipublikasikan.</p>
+      </div>
+
+      <p id="pesan-admin" class="hidden text-sm font-bold mt-4"></p>
+
+      <div id="modal-hapus" class="hidden fixed inset-0 z-50 items-center justify-center bg-black/50 p-4">
+        <div class="bg-white dark:bg-gray-800 rounded-[14px] shadow-md p-6 w-full max-w-sm text-center">
+          <div class="text-4xl mb-2">🗑️</div>
+          <h2 class="text-lg font-bold text-[#843f55] dark:text-pink-300 mb-2">Hapus Produk?</h2>
+          <p class="mb-5 text-sm">Yakin ingin menghapus <strong id="nama-produk-hapus">produk ini</strong>? Tindakan ini tidak bisa dibatalkan.</p>
+          <div class="flex gap-3 justify-center">
+            <button id="batal-hapus" type="button" class="bg-gray-200 dark:bg-gray-700 px-5 py-2 rounded-lg font-bold cursor-pointer hover:bg-gray-300 dark:hover:bg-gray-600 transition">Batal</button>
+            <button id="konfirmasi-hapus" type="button" class="bg-red-600 text-white px-5 py-2 rounded-lg font-bold cursor-pointer hover:bg-red-700 transition">Ya, Hapus</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="text-center text-sm py-4 opacity-70">© 2026 Zijah Sweet Treats - Panel Admin</footer>
+  </div>
+</div>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

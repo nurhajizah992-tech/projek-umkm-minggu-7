@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config = { darkMode: 'class' }</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beranda | Zijah Sweet Treats</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="m-0 font-sans bg-[#fff8f5] text-[#513b3b] dark:bg-gray-900 dark:text-gray-100 transition-colors">
+
+<header class="bg-[#f3c6c6] dark:bg-gray-800 px-[7%] py-5 flex justify-between items-center flex-wrap gap-2.5 shadow-md">
+  <a href="index.html" class="text-[25px] font-bold text-[#843f55] dark:text-pink-300 no-underline">Zijah Sweet Treats 🧁</a>
+  <nav class="flex items-center gap-4 flex-wrap">
+    <a href="index.html" class="text-[#843f55] dark:text-pink-300 font-bold underline transition">Beranda</a>
+    <a href="katalog.html" class="text-[#843f55] dark:text-pink-300 hover:underline transition">Katalog</a>
+    <a href="tentang.html" class="text-[#843f55] dark:text-pink-300 hover:underline transition">Tentang</a>
+    <a href="kontak.html" class="text-[#843f55] dark:text-pink-300 hover:underline transition">Kontak</a>
+    <button id="tombol-gelap" class="bg-white dark:bg-gray-700 text-[#843f55] dark:text-pink-300 font-bold px-3 py-1.5 rounded-lg shadow cursor-pointer hover:shadow-lg transition">🌙 Mode Gelap</button>
+  </nav>
+</header>
+
+<section class="text-center px-5 py-[55px] bg-[#ffe6e2] dark:bg-gray-800">
+  <h1 class="text-[28px] sm:text-4xl font-bold text-[#843f55] dark:text-pink-300 my-4">Sweet Moments, Sweet Treats!</h1>
+  <p class="leading-[1.7] mb-5">Dessert lezat untuk menemani hari-harimu.<br>Pilih camilan manis favoritmu di sini!</p>
+  <a href="katalog.html" class="inline-block bg-[#a6536a] text-white px-5 py-3 rounded-lg shadow-md cursor-pointer hover:bg-[#843f55] hover:shadow-lg hover:-translate-y-0.5 transition">Lihat Katalog</a>
+</section>
+
+<main>
+<section class="max-w-[1100px] mx-auto px-5 py-[35px]">
+  <h2 class="text-center text-2xl font-bold text-[#843f55] dark:text-pink-300 mb-6">Kenapa Zijah Sweet Treats?</h2>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-[22px]">
+    <div class="bg-white dark:bg-gray-800 rounded-[14px] overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition p-5 text-center"><div class="text-4xl mb-2">🍰</div><h3 class="font-bold text-[#843f55] dark:text-pink-300 mb-1">Dibuat Segar</h3><p class="text-sm">Dibuat setiap hari dengan bahan pilihan.</p></div>
+    <div class="bg-white dark:bg-gray-800 rounded-[14px] overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition p-5 text-center"><div class="text-4xl mb-2">💰</div><h3 class="font-bold text-[#843f55] dark:text-pink-300 mb-1">Harga Bersahabat</h3><p class="text-sm">Mulai dari Rp15.000 per porsi.</p></div>
+    <div class="bg-white dark:bg-gray-800 rounded-[14px] overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition p-5 text-center"><div class="text-4xl mb-2">💬</div><h3 class="font-bold text-[#843f55] dark:text-pink-300 mb-1">Pesan Mudah</h3><p class="text-sm">Cukup pesan lewat WhatsApp.</p></div>
+  </div>
+</section>
+
+<section class="max-w-[1100px] mx-auto px-5 py-[35px]">
+  <h2 class="text-center text-2xl font-bold text-[#843f55] dark:text-pink-300 mb-6">Produk Unggulan</h2>
+  <div id="produk-unggulan" class="grid grid-cols-1 sm:grid-cols-2 gap-[22px]"></div>
+</section>
+
+<section class="max-w-[1100px] mx-auto px-5 py-[35px]">
+  <h2 class="text-center text-2xl font-bold text-[#843f55] dark:text-pink-300 mb-6">Kata Pelanggan</h2>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-[22px]">
+    <blockquote class="bg-white dark:bg-gray-800 rounded-[14px] overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition p-5"><p class="mb-3">"Brownies-nya lembut banget, cokelatnya terasa!"</p><footer class="text-sm font-bold text-[#843f55] dark:text-pink-300">- Rina, Ketapang</footer></blockquote>
+    <blockquote class="bg-white dark:bg-gray-800 rounded-[14px] overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition p-5"><p class="mb-3">"Tiramisu cup-nya enak dan tidak terlalu manis."</p><footer class="text-sm font-bold text-[#843f55] dark:text-pink-300">- Dewi, Ketapang</footer></blockquote>
+    <blockquote class="bg-white dark:bg-gray-800 rounded-[14px] overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition p-5"><p class="mb-3">"Pesan lewat WhatsApp gampang, sampainya cepat."</p><footer class="text-sm font-bold text-[#843f55] dark:text-pink-300">- Ayu, Ketapang</footer></blockquote>
+  </div>
+</section>
+
+<section class="mx-5 mb-10 max-w-[1100px] md:mx-auto bg-[#f3c6c6] dark:bg-gray-800 rounded-[14px] p-8 text-center shadow-md">
+  <h2 class="text-2xl font-bold text-[#843f55] dark:text-pink-300 mb-2">Siap memesan?</h2>
+  <p class="mb-4">Hubungi kami sekarang untuk pesan dessert favoritmu.</p>
+  <a href="kontak.html" class="inline-block bg-[#a6536a] text-white px-5 py-3 rounded-lg shadow-md cursor-pointer hover:bg-[#843f55] hover:shadow-lg hover:-translate-y-0.5 transition">Pesan Sekarang</a>
+</section>
+</main>
+
+<footer class="bg-[#f3c6c6] dark:bg-gray-800 text-center p-[22px] text-[#843f55] dark:text-pink-300">
+  <strong>Zijah Sweet Treats 🧁</strong>
+  <p class="my-2 flex justify-center gap-4 flex-wrap"><a href="index.html" class="hover:underline">Beranda</a> <a href="katalog.html" class="hover:underline">Katalog</a> <a href="tentang.html" class="hover:underline">Tentang</a> <a href="kontak.html" class="hover:underline">Kontak</a> <a href="admin/login.html" class="hover:underline opacity-70">Admin</a></p>
+  <p>Dibuat dengan cinta untuk pencinta makanan manis.</p>
+  <p>© 2026 Zijah Sweet Treats</p>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/produk.js"></script>
+<script>tampilkanProduk("produk-unggulan", [0, 3]);</script>
+</body>
+</html>
